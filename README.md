@@ -239,7 +239,8 @@ pip install -r requirements.txt
 
 ### Gender Detection
 
-![Gender Detection](<img width="1366" height="768" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/d8f9f662-8b0e-4ccc-b32f-b00e4eebdcb3" />
+![Gender Detection](<img width="1366" height="768" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/ac3c4e92-1334-4cd0-b43b-809748f2fca2" />
+
 )
 
 ## Author
