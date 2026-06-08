@@ -239,15 +239,9 @@ pip install -r requirements.txt
 
 ### Gender Detection
 
-![Gender Detection](screenshots/gender_detection.png)
+![Gender Detection](<img width="1366" height="768" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/d8f9f662-8b0e-4ccc-b32f-b00e4eebdcb3" />
+)
 
-### Model Training
-
-![Training](screenshots/training.png)
-
-### Image Recognition
-
-![Recognition](screenshots/recognition.png)
 ## Author
 
 Likitha Nandini
